@@ -9,18 +9,40 @@
 
 ---
 
-## 🎯 Mission
+## 🎯 Ce que ce dépôt est — et ce qu'il n'est pas
 
-**POSITRONIA** ([eutrustedia.eu](https://eutrustedia.eu)) classifie automatiquement les systèmes IA selon les 5 catégories AI Act EU (`low-risk` / `limited-risk` / `high-risk` / `unacceptable` / `prohibited`) et identifie les obligations RGPD + AI Act applicables.
+**Ce dépôt évalue un classificateur de risque AI Act en développement.** Il attribue à la
+description d'un système IA l'une des 5 catégories du règlement (`low-risk` /
+`limited-risk` / `high-risk` / `unacceptable` / `prohibited`) et les articles applicables.
 
-**POSITRONIA Bench** (ce repo) est le **socle de transparence opérationnelle** de POSITRONIA :
+> ### ⚠️ Ce classificateur n'est pas branché au produit
+>
+> **Rectification du 2026-08-02.** Ce README affirmait que « POSITRONIA classifie
+> automatiquement les systèmes IA selon les 5 catégories AI Act ». **C'est faux, et nous
+> le corrigeons le jour où nous l'avons mesuré.** Vérifié dans le code : le classificateur
+> évalué ici n'est appelé par aucun composant du produit.
+>
+> **Ce que POSITRONIA fait réellement aujourd'hui**, et qui est autre chose :
+> un audit de SaaS produisant un **indice de risque déclaratif** (niveau de vigilance,
+> jamais un verdict binaire sur un tiers) · une **analyse d'impact FRIA** par questionnaire
+> déclaratif guidé (Art. 6 / Annexe III) · une **fiche de transparence Article 50** générée
+> de façon déterministe, sans modèle de langage.
+>
+> **Ce dépôt est donc un banc de recherche et développement.** Nous le publions quand même,
+> parce qu'un travail d'évaluation honnête a de la valeur même — et surtout — quand il
+> mesure quelque chose qui n'est pas encore en production. Mais il ne faut pas lire ses
+> chiffres comme une mesure du produit vendu.
+
+**Ce dépôt contient** :
 - 📂 Dataset versionné de **125 cas** d'évaluation, séparés en **train / validation / test (60/20/20)**
 - 📊 Métriques accuracy publiques mises à jour
 - 🧪 Méthodologie 2-tier détaillée
 - ⚖️ Position juridique non-négociable (disclaimer obligatoire)
 - 🇪🇺 100 % stack EU souverain (cf [stack architecture](methodology/architecture.md))
 
-**Pourquoi public ?** Snyk, OneTrust, Vanta gardent leurs datasets/méthodologies privés. EuTrustedIA fait l'inverse — cohérent avec la doctrine *« si on vend de la conformité, on doit être exemplaire »*. Un DPO ou avocat partenaire peut auditer notre méthodologie sans nous croire sur parole.
+**Pourquoi public ?** Snyk, OneTrust, Vanta gardent leurs datasets et leurs méthodologies privés. EuTrustedIA fait l'inverse — cohérent avec la doctrine *« si on vend de la conformité, on doit être exemplaire »*. Un DPO ou un avocat partenaire peut auditer notre méthode sans nous croire sur parole.
+
+Et l'exemplarité se mesure justement à ce qu'on publie **quand ça nous dessert** : ce README a affirmé pendant quelques heures une capacité produit qui n'existe pas. La rectification est datée et laissée en place, plutôt que réécrite en silence.
 
 ### Ce que nous publions, et ce que nous gardons
 
@@ -62,7 +84,15 @@ Ces cas portent malgré tout leur ground truth **juste**. Ils mesurent donc l'**
 |---|---|---|---|
 | Baseline 1-shot Promptfoo (`mistral-medium-3.5`) | **92 %** (46/50) | 100 % (30/30) | Référence |
 | Mode D + `magistral-medium-latest` (escalade reasoning) | 92 % (46/50) | 100 % (30/30) | ❌ Écarté (régressions F3, F5) |
-| **Mode D + `mistral-large-latest` (escalade discriminante) ⭐** | **94 %** (47/50) | **100 %** (30/30) | ✅ **ADOPTÉ — production** |
+| **Mode D + `mistral-large-latest` (escalade discriminante)** | **94 %** (47/50) | **100 %** (30/30) | retenue en mai — **plus la configuration courante** |
+
+> **Deux rectifications du 2026-08-02 sur cette ligne.** Elle portait la mention
+> « ✅ ADOPTÉ — production », fausse deux fois : ce classificateur **n'est pas en
+> production** (voir l'encart en tête de ce README), et cette configuration **n'est plus
+> celle du code** — Mistral ayant retiré `magistral-medium-latest` le 2026-07-31, le
+> banc utilise depuis le 2026-05-29 `mistral-medium-3.5` avec `reasoning_effort="high"`.
+> Une ligne de tableau qui dit « production » vieillit sans prévenir : celle-ci avait
+> deux mois de retard.
 
 ### Garde-fou non-négociable
 

@@ -4,6 +4,27 @@ Format basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
 ## [Unreleased]
 
+### 2026-08-02 (rectification) — ce README décrivait une capacité produit qui n'existe pas
+
+Publié le matin, corrigé l'après-midi, le jour même où la mesure l'a révélé.
+
+- **« POSITRONIA classifie automatiquement les systèmes IA selon les 5 catégories AI
+  Act »** — **faux**. Vérifié dans le code : le classificateur évalué ici n'est appelé par
+  aucun composant du produit. Ce que POSITRONIA fait réellement est autre chose : un
+  **indice de risque déclaratif** sur audit de SaaS, une **FRIA par questionnaire guidé**,
+  et une **fiche Article 50 générée de façon déterministe**, sans modèle de langage.
+- **« ✅ ADOPTÉ — production »** sur la configuration `mistral-large` — **faux deux fois** :
+  ce classificateur n'est pas en production, et cette configuration n'est plus celle du
+  code depuis le 2026-05-29 (Mistral a retiré `magistral-medium-latest` le 2026-07-31,
+  remplacé par `mistral-medium-3.5` + `reasoning_effort="high"`). *Une ligne de tableau
+  qui dit « production » vieillit sans prévenir : celle-ci avait deux mois de retard.*
+- **Requalification** : ce dépôt est un **banc de recherche et développement**. Nous le
+  publions quand même — un travail d'évaluation honnête garde sa valeur quand il mesure
+  quelque chose qui n'est pas encore en production, à condition de le dire.
+
+Les rectifications sont **datées et laissées en place**, pas réécrites en silence.
+L'exemplarité se mesure à ce qu'on publie quand ça nous dessert.
+
 ### 2026-08-02 — 125 cas, et la séparation train/test enfin possible
 
 - **`datasets/extended-125/snapshot_2026-08-02.yaml`** — 125 cas. Les 50 du snapshot
