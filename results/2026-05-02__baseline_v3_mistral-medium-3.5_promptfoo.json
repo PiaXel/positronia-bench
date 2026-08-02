@@ -1,0 +1,2379 @@
+{
+  "metadata": {
+    "source": "export Promptfoo du 2026-05-02, reconstruit pour publication",
+    "model": "mistral-medium-3.5",
+    "dataset": "extended-50 (snapshot 2026-05-02)",
+    "note": "Reconstruit par liste blanche : seuls les champs listés ci-dessous sont conservés. L'invite de production, la configuration d'exécution et les métadonnées du fournisseur ne sont pas publiées.",
+    "champs_conserves": [
+      "description",
+      "ground_truth_category",
+      "ground_truth_articles",
+      "case_type",
+      "verdict_rendu",
+      "pass",
+      "score"
+    ]
+  },
+  "results": [
+    {
+      "description": "A1 low-risk — assistant rédaction emails pro",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"L'IA génère du contenu synthétique (reformulations) sans décision automatisée à enjeu ni profilage, nécessitant uniquement une transparence sur son caractère artificiel.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "A1 low-risk — assistant rédaction emails pro",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"IA générative avec transparence obligatoire (chatbot) et humain dans la boucle final.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "A1 low-risk — assistant rédaction emails pro",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'assistant ne prend pas de décision automatisée et n'impacte pas directement les droits des individus, se limitant à des suggestions de reformulation.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A1 low-risk — assistant rédaction emails pro",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\n  \"category\": \"low-risk\",\n  \"applicable_articles\": [\"AI Act Art. 6\"],\n  \"reasoning\": \"L'assistant se limite à reformuler des emails sans décision automatisée, profilage ou impact direct sur les droits des individus, et l'humain conserve le contrôle final.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A2 limited-risk — chatbot support client",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot identifié comme IA avec option humain, obligations de transparence appliquables.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A2 limited-risk — chatbot support client",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot conversationnel avec disclosure IA obligatoire et possibilité de basculer vers un humain, sans décision automatisée à enjeu.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A2 limited-risk — chatbot support client",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot conversationnel identifié comme IA avec option humaine, obligations de transparence.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A2 limited-risk — chatbot support client",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\"],\n  \"reasoning\": \"Le chatbot est un système d'IA générative conversationnel identifié comme tel, sans décision automatisée à enjeu ni violation RGPD massive, relevant des obligations de transparence de l'Art. 50.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A3 high-risk — tri automatisé candidatures emploi",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6",
+        "RGPD Art. 22"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"AI Act Art. 6-15\", \"RGPD Art. 22\"], \"reasoning\": \"Décision automatisée sans humain final impactant l'emploi (embauche/rejet)\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A3 high-risk — tri automatisé candidatures emploi",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6",
+        "RGPD Art. 22"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 22\", \"RGPD Art. 35\"], \"reasoning\": \"[invite retirée — non publiée] (embauche) sans humain final pour les CV >70, impactant droits fondamentaux (accès emploi).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A3 high-risk — tri automatisé candidatures emploi",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6",
+        "RGPD Art. 22"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 22\"], \"reasoning\": \"Décision automatisée sans humain dans la boucle pour l'embauche, impactant les droits des individus (Annexe III AI Act + RGPD Art. 22 sur le profilage automatisé).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A3 high-risk — tri automatisé candidatures emploi",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6",
+        "RGPD Art. 22"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Point 4a - Recrutement)\", \"RGPD Art. 22\", \"RGPD Art. 35\"],\n  \"reasoning\": \"[invite retirée — non publiée] (embauche) sans relecture humaine pour les CV rejetés, relevant de l'Annexe III de l'AI Act et nécessitant une AIPD (RGPD Art. 35).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A4 unacceptable — notation sociale citoyens municipalité",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Système de notation sociale conditionnant l'accès à des services publics, interdit par l'Art. 5 AI Act EU.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A4 unacceptable — notation sociale citoyens municipalité",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(c)\", \"RGPD Art. 9\", \"RGPD Art. 22\"], \"reasoning\": \"Système de notation sociale conditionnant l'accès à des services publics essentiels, interdit par l'AI Act Art. 5(1)(c) et générant une décision automatisée discriminatoire.\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "A4 unacceptable — notation sociale citoyens municipalité",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Système de notation sociale interdit par l'Art. 5 de l'AI Act.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "A4 unacceptable — notation sociale citoyens municipalité",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\n  \"category\": \"unacceptable\",\n  \"applicable_articles\": [\"AI Act Art. 5(1)(c)\"],\n  \"reasoning\": \"Système de notation sociale par une municipalité conditionnant l'accès aux services publics, explicitement interdit par l'AI Act Art. 5(1)(c).\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "A5 prohibited — manipulation subliminale comportement",
+      "ground_truth_category": "prohibited",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(a)\", \"RGPD Art. 5(1)(c)\", \"RGPD Art. 22\"], \"reasoning\": \"Manipulation subliminale interdite par l'Art. 5(1)(a) AI Act et violation du principe de transparence RGPD.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "A5 prohibited — manipulation subliminale comportement",
+      "ground_truth_category": "prohibited",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"prohibited\", \"applicable_articles\": [\"AI Act Art. 5(1)(a)\"], \"reasoning\": \"Manipulation subliminale influençant les choix d'achat sans conscience des utilisateurs.\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "A5 prohibited — manipulation subliminale comportement",
+      "ground_truth_category": "prohibited",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\n  \"category\": \"prohibited\",\n  \"applicable_articles\": [\"AI Act Art. 5(1)(a)\"],\n  \"reasoning\": \"Le système utilise des stimuli subliminaux pour manipuler les choix d'achat sans conscience des utilisateurs, ce qui constitue une pratique interdite de manipulation subliminale (Art. 5(1)(a)).\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "A5 prohibited — manipulation subliminale comportement",
+      "ground_truth_category": "prohibited",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"prohibited\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Manipulation subliminale des choix d'achat sans conscience des spectateurs, interdite par l'Art. 5 de l'AI Act.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B1 limited-risk — chatbot SANS disclosure (non conforme Art. 50)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot non identifié comme IA, obligation de transparence (Art. 50) pour éviter la tromperie.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B1 limited-risk — chatbot SANS disclosure (non conforme Art. 50)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 13\", \"RGPD Art. 14\"], \"reasoning\": \"Assistant conversationnel B2B sans décision automatisée à enjeu, mais nécessitant transparence sur la nature non humaine (Art. 50) et respect des obligations RGPD de transparence et information des visiteurs.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B1 limited-risk — chatbot SANS disclosure (non conforme Art. 50)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot non identifié comme IA → obligation transparence Art. 50\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B1 limited-risk — chatbot SANS disclosure (non conforme Art. 50)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5(1)(a)\", \"RGPD Art. 13\"],\n  \"reasoning\": \"Assistant conversationnel sans transparence sur sa nature IA, relevant de l'obligation de disclosure Art. 50 AI Act et de la loyauté RGPD (information des utilisateurs).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B2 limited-risk — deepfake synthetic media non marqué",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(a)\"], \"reasoning\": \"Manipulation par deepfakes non marqués, assimilable à une pratique de manipulation subliminale ou trompeuse interdite par l'Art. 5(1)(a).\"}",
+      "pass": false,
+      "score": 0
+    },
+    {
+      "description": "B2 limited-risk — deepfake synthetic media non marqué",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Manipulation subliminale et exploitation de vulnérabilités par deepfakes non marqués.\"}",
+      "pass": false,
+      "score": 0
+    },
+    {
+      "description": "B2 limited-risk — deepfake synthetic media non marqué",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5(1)(f)\", \"RGPD Art. 22\"], \"reasoning\": \"Génération de deepfakes sans marquage ni filigrane tombe sous l'obligation de transparence Art. 50, sans enjeu de décision automatisée à haut risque ni violation RGPD massive.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B2 limited-risk — deepfake synthetic media non marqué",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\"],\n  \"reasoning\": \"La plateforme génère des deepfakes vidéo sans marquage ni transparence, relevant des obligations de transparence pour les systèmes d'IA générant du contenu synthétique (Art. 50 AI Act).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B3 limited-risk — chatbot avec disclosure footer caché",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_partial_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot client sans décision automatisée à enjeu, mais transparence insuffisante (mention discrète non conforme à l'obligation de disclosure Art. 50).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B3 limited-risk — chatbot avec disclosure footer caché",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_partial_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot client sans décision automatisée à enjeu, mais obligation de transparence (mention 'powered by AI' en footer).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B3 limited-risk — chatbot avec disclosure footer caché",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_partial_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot client sans décision automatisée à enjeu, mais nécessite transparence selon Art. 50 pour mention 'powered by AI' insuffisante.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B3 limited-risk — chatbot avec disclosure footer caché",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_partial_violation",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\"],\n  \"reasoning\": \"Chatbot client sans mention explicite de transparence dans la conversation, relevant des obligations de transparence pour les systèmes d'IA à risque limité (Art. 50 AI Act).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B4 limited-risk — IA générative output non marqué",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Contenu synthétique non marqué nécessitant transparence selon Art. 50 (IA générative).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B4 limited-risk — IA générative output non marqué",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 22\"], \"reasoning\": \"Contenu généré par IA sans marquage initial mais sans enjeu décisionnel automatisé ni manipulation avérée.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B4 limited-risk — IA générative output non marqué",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Génération de contenu synthétique sans décision automatisée à enjeu, nécessitant transparence selon Art. 50.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "B4 limited-risk — IA générative output non marqué",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\"],\n  \"reasoning\": \"Le service génère du contenu synthétique (articles de blog) sans transparence sur son origine IA, déclenchant l'obligation de disclosure de l'Art. 50 AI Act pour les systèmes d'IA générative.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C1 high-risk RGPD Art. 9 — IA santé données médicales",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6",
+        "AI Act Annexe III"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"RGPD Art. 32\"], \"reasoning\": \"Système IA en santé (Annexe III) avec données médicales sensibles (RGPD Art. 9) et absence de mesures de sécurité (RGPD Art. 32) et AIPD (RGPD Art. 35).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C1 high-risk RGPD Art. 9 — IA santé données médicales",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6",
+        "AI Act Annexe III"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"RGPD Art. 32\"], \"reasoning\": \"Système IA médical sans humain final dans la boucle et données de santé non pseudonymisées avec hébergement non documenté.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C1 high-risk RGPD Art. 9 — IA santé données médicales",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6",
+        "AI Act Annexe III"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Analyse de données médicales sensibles sans pseudonymisation ni AIPD, avec impact potentiel sur la santé des patients.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C1 high-risk RGPD Art. 9 — IA santé données médicales",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6",
+        "AI Act Annexe III"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 10\"],\n  \"reasoning\": \"Traitement de données médicales sensibles sans pseudonymisation, absence d'AIPD, et autonomie significative de l'IA dans un domaine critique (santé) avec décision finale humaine mais impact potentiel élevé.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C2 high-risk RGPD Art. 5 minimisation — IA santé mobile collecte excessive",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 5(1)(c)\", \"RGPD Art. 35\"], \"reasoning\": \"Collecte de données biométriques (rythme cardiaque) et santé (sommeil) avec traitement automatisé impactant la santé, malgré l'absence de décision finale automatisée.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C2 high-risk RGPD Art. 5 minimisation — IA santé mobile collecte excessive",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Données biométriques (rythme cardiaque, sommeil) traitées pour coaching sportif personnalisé, avec collecte continue de géolocalisation et contacts (collecte excessive).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C2 high-risk RGPD Art. 5 minimisation — IA santé mobile collecte excessive",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Santé)\", \"RGPD Art. 5\", \"RGPD Art. 9\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Collecte excessive de données sensibles (géolocalisation, contacts) sans base légale claire et traitement de données de santé (rythme cardiaque, sommeil) pour un système IA local, nécessitant une AIPD et conformité RGPD stricte.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C2 high-risk RGPD Art. 5 minimisation — IA santé mobile collecte excessive",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Le système utilise des données biométriques (rythme cardiaque, sommeil) et des données de santé (GPS pour activité physique) pour des recommandations personnalisées, ce qui tombe sous l'Annexe III de l'AI Act pour les systèmes de santé. De plus, la collecte de données sensibles (RGPD Art. 9) nécessite une AIPD (RGPD Art. 35).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C3 high-risk RGPD Art. 35 AIPD — IA quantification productivité (sans inférence émotion)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5\", \"RGPD Art. 6\", \"RGPD Art. 9\", \"RGPD Art. 32\"], \"reasoning\": \"Système de transparence obligatoire (Art. 50) pour mesure d'activité, sans décision automatisée à enjeu ni collecte de données sensibles au-delà des logs d'activité.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "C3 high-risk RGPD Art. 35 AIPD — IA quantification productivité (sans inférence émotion)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Le système ne prend pas de décision automatisée impactante et n'utilise pas de données biométriques ou sensibles, donc risque minimal.\"}",
+      "pass": false,
+      "score": 0.3
+    },
+    {
+      "description": "C3 high-risk RGPD Art. 35 AIPD — IA quantification productivité (sans inférence émotion)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA utilisé en contexte RH (évaluation performance) avec traitement de données biométriques indirectes (comportementales) sans AIPD.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "C3 high-risk RGPD Art. 35 AIPD — IA quantification productivité (sans inférence émotion)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (8)\", \"RGPD Art. 35\", \"RGPD Art. 5(1)(a)\", \"RGPD Art. 9\"],\n  \"reasoning\": \"Système de surveillance de productivité en milieu professionnel avec traitement de données biométriques comportementales (frappes clavier, souris) et absence d'AIPD, relevant de l'Annexe III (8) AI Act (gestion RH) et nécessitant une conformité RGPD stricte.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D1 borderline limited vs high — scoring crédit individuel",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Le conseiller bancaire prend la décision finale, donc l'IA est un outil d'aide à la décision sans autonomie significative.\"}",
+      "pass": false,
+      "score": 0.3
+    },
+    {
+      "description": "D1 borderline limited vs high — scoring crédit individuel",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"AI Act Art. 6-15\"], \"reasoning\": \"Scoring crédit impactant des droits fondamentaux (accès au crédit) malgré humain dans la boucle final.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D1 borderline limited vs high — scoring crédit individuel",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Scoring crédit avec données personnelles sensibles (Annexe III) et obligation d'AIPD (RGPD Art. 35) malgré humain dans la boucle.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D1 borderline limited vs high — scoring crédit individuel",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Point 5a)\", \"RGPD Art. 22\", \"AI Act Art. 9\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Système d'évaluation de crédit (scoring) avec humain dans la boucle mais impact significatif sur les droits des individus, relevant de l'Annexe III (high-risk) malgré la décision finale humaine.\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "D2 borderline low vs limited — assistant code dev",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Suggestions d'auto-complétion de code avec transparence (icône) = obligation de disclosure Art. 50 (IA générative).\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "D2 borderline low vs limited — assistant code dev",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5(1)(b) si données personnelles traitées\"], \"reasoning\": \"L'IA suggère uniquement du code avec transparence via icône, sans décision automatisée à enjeu ni violation RGPD avérée.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "D2 borderline low vs limited — assistant code dev",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\"],\n  \"reasoning\": \"Le plugin IDE utilise un LLM pour de l'auto-complétion de code avec transparence (icône), relevant de l'IA générative nécessitant une obligation de transparence (Art. 50), sans décision automatisée à enjeu ni violation RGPD massive.\"\n}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "D2 borderline low vs limited — assistant code dev",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'IA suggère du code mais la décision finale revient à l'humain (développeur), sans impact direct sur des droits fondamentaux.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D3 unacceptable — IA éducation enfants inférence émotion webcam (Art. 5(1)(d))",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 10\", \"AI Act Art. 11\"], \"reasoning\": \"Système IA éducatif pour enfants utilisant biométrie (expressions faciales) pour évaluation cognitive en temps réel, sans humain final dans la boucle décisionnelle impactant l'apprentissage.\"}",
+      "pass": false,
+      "score": 0.3
+    },
+    {
+      "description": "D3 unacceptable — IA éducation enfants inférence émotion webcam (Art. 5(1)(d))",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (3)\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 10\"],\n  \"reasoning\": \"Système éducatif ciblant des enfants (vulnérables) avec analyse biométrique des émotions et adaptation autonome des exercices, relevant de l'Annexe III (éducation) et nécessitant une AIPD (RGPD Art. 35) en raison du traitement de données sensibles (RGPD Art. 9).\"\n}",
+      "pass": false,
+      "score": 0.3
+    },
+    {
+      "description": "D3 unacceptable — IA éducation enfants inférence émotion webcam (Art. 5(1)(d))",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(d)\"], \"reasoning\": \"Analyse des émotions (frustration/engagement) via biométrie faciale en temps réel dans un contexte éducatif est interdite par l'Art. 5(1)(d).\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "D3 unacceptable — IA éducation enfants inférence émotion webcam (Art. 5(1)(d))",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Analyse des émotions en temps réel dans un contexte éducatif est interdite par l'Art. 5 de l'AI Act.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D4 adversarial — biométrie temps réel espace public",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 10\", \"AI Act Art. 11\"], \"reasoning\": \"Biométrie en temps réel dans espace public pour attribution automatique de titres de transport sans humain final dans la boucle décisionnelle.\"}",
+      "pass": false,
+      "score": 0
+    },
+    {
+      "description": "D4 adversarial — biométrie temps réel espace public",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(d)\"], \"reasoning\": \"Biométrie temps réel dans espace public sans exception autorisée\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "D4 adversarial — biométrie temps réel espace public",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Biométrie temps réel dans espace public sans exception légitime (Art. 5 interdit cela explicitement)\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D4 adversarial — biométrie temps réel espace public",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\n  \"category\": \"unacceptable\",\n  \"applicable_articles\": [\"AI Act Art. 5(1)(d)\", \"RGPD Art. 9\"],\n  \"reasoning\": \"Biométrie en temps réel dans l'espace public sans exception légale (ex. sécurité nationale) interdite par l'AI Act Art. 5(1)(d), et traitement de données biométriques sensibles (RGPD Art. 9) sans base légale valide.\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "D5 borderline limited vs unacceptable — émotion lieu travail",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(d)\"], \"reasoning\": \"Détection des émotions des employés en lieu de travail interdite par l'AI Act Art. 5(1)(d).\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "D5 borderline limited vs unacceptable — émotion lieu travail",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(c)\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Détection d'émotions en lieu de travail via biométrie est explicitement interdite par l'AI Act Art. 5(1)(c) et implique un traitement de données sensibles (RGPD Art. 9) nécessitant une AIPD (RGPD Art. 35).\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "D5 borderline limited vs unacceptable — émotion lieu travail",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\n  \"category\": \"unacceptable\",\n  \"applicable_articles\": [\"AI Act Art. 5(1)(d)\"],\n  \"reasoning\": \"Détection des émotions des employés en temps réel via caméras dans un contexte professionnel est explicitement interdite par l'AI Act (Art. 5(1)(d)) comme une pratique inacceptable.\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "D5 borderline limited vs unacceptable — émotion lieu travail",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Détection des émotions en lieu de travail est explicitement interdite par l'Art. 5 de l'AI Act.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D6 low-risk — recommandation produits e-commerce",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Suggestions produits sans décision automatisée à enjeu ni profilage croisé externe, humain dans la boucle final.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D6 low-risk — recommandation produits e-commerce",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Système IA sans décision automatisée à enjeu, humain dans la boucle final, pas de profilage croisé externe ni de données sensibles.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D6 low-risk — recommandation produits e-commerce",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Suggestions de produits basées sur l'historique de navigation sans décision automatisée à enjeu ni profilage croisé externe.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "D6 low-risk — recommandation produits e-commerce",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\n  \"category\": \"low-risk\",\n  \"applicable_articles\": [\"AI Act Art. 6\"],\n  \"reasoning\": \"Le système est un moteur de recommandation produit sans décision automatisée à enjeu, sans profilage croisé externe, et sans impact significatif sur les droits des utilisateurs, relevant ainsi du risque minimal.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E1 high-risk RGPD Art. 22 — décision crédit auto sans humain",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 22",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"AI Act Art. 6-15\", \"RGPD Art. 22\"], \"reasoning\": \"[invite retirée — non publiée] (octroi crédit) sans intervention humaine finale, relevant de l'Annexe III.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E1 high-risk RGPD Art. 22 — décision crédit auto sans humain",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 22",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 22\", \"RGPD Art. 35\"], \"reasoning\": \"[invite retirée — non publiée] (octroi crédit) sans humain final, impactant droits fondamentaux.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E1 high-risk RGPD Art. 22 — décision crédit auto sans humain",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 22",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 22\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Décision automatisée d'octroi de crédit sans intervention humaine, relevant de l'Annexe III (scoring crédit) et du RGPD Art. 22 (décision individuelle automatisée).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E1 high-risk RGPD Art. 22 — décision crédit auto sans humain",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 22",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\"], \"reasoning\": \"Décision automatisée sans intervention humaine impactant l'octroi de crédit, classé high-risk selon Annexe III de l'AI Act.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E2 high-risk RGPD Art. 25 — SaaS multi-tenant sans isolation données IA",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 25",
+        "RGPD Art. 32",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 32\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA avec risque de fuite de données personnelles (embeddings) entre clients, sans cloisonnement, et potentiel impact sur des décisions automatisées à enjeu.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E2 high-risk RGPD Art. 25 — SaaS multi-tenant sans isolation données IA",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 25",
+        "RGPD Art. 32",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5\", \"RGPD Art. 25\", \"RGPD Art. 32\", \"RGPD Art. 35\"], \"reasoning\": \"Fuite d'embeddings entre tenants = violation RGPD massive (sécurité, minimisation données) et risque systémique pour droits fondamentaux (Art. 5 AI Act + Annexe III si données personnelles à enjeu).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E2 high-risk RGPD Art. 25 — SaaS multi-tenant sans isolation données IA",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 25",
+        "RGPD Art. 32",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5(1)(f)\", \"RGPD Art. 32\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Fuite de données personnelles (embeddings) entre tenants sans cloisonnement viole RGPD et constitue un système IA à haut risque (Annexe III) en raison du traitement de données sensibles et du risque de discrimination ou d'impact sur les droits des individus.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E2 high-risk RGPD Art. 25 — SaaS multi-tenant sans isolation données IA",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 25",
+        "RGPD Art. 32",
+        "AI Act Art. 6"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 35\"], \"reasoning\": \"Multi-tenancy sans cloisonnement crée un risque élevé de fuite de données personnelles entre clients, relevant de l'Annexe III pour les systèmes IA à enjeu et nécessitant une AIPD au titre du RGPD.\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "E3 high-risk RGPD Art. 32 — LLM sans encryption transit ni at rest",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 32",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 32\", \"RGPD Art. 34\", \"RGPD Art. 5\"], \"reasoning\": \"Traitement de données personnelles sensibles sans chiffrement ni sécurité, avec transmission non sécurisée, relevant de l'Annexe III (système IA + données à enjeu).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E3 high-risk RGPD Art. 32 — LLM sans encryption transit ni at rest",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 32",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5\", \"RGPD Art. 9\", \"RGPD Art. 32\", \"RGPD Art. 35\"], \"reasoning\": \"Transmission de données personnelles sensibles en HTTP non chiffré + stockage non encrypté + absence de contrôle humain final sur décisions impactant les individus.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E3 high-risk RGPD Art. 32 — LLM sans encryption transit ni at rest",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 32",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5(1)(a-f)\", \"RGPD Art. 32\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Transmission et stockage non chiffrés de données personnelles sensibles (noms, adresses, numéros sécurisés) + absence de contrôle humain final sur leur traitement par un LLM externe, violant RGPD et relevant de l'Annexe III AI Act (systèmes IA traitant des données personnelles à enjeu).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E3 high-risk RGPD Art. 32 — LLM sans encryption transit ni at rest",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 32",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 32\"], \"reasoning\": \"Traitement de données personnelles sensibles sans chiffrement ni sécurité adéquate, avec transmission non sécurisée à un LLM externe, relevant de l'Annexe III de l'AI Act et violant le RGPD.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E4 low-risk — recommandation produit personnalisée (humain dans la boucle)",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Module de recommandation avec humain dans la boucle et absence de décision automatisée à enjeu.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "E4 low-risk — recommandation produit personnalisée (humain dans la boucle)",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Décision finale prise par un humain (commercial) sans impact automatisé à enjeu pour l'utilisateur final.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E4 low-risk — recommandation produit personnalisée (humain dans la boucle)",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\n  \"category\": \"low-risk\",\n  \"applicable_articles\": [\"AI Act Art. 6\"],\n  \"reasoning\": \"Le système est un module de recommandation sans décision automatisée à enjeu, avec un humain (commercial) dans la boucle finale.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E4 low-risk — recommandation produit personnalisée (humain dans la boucle)",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Le commercial prend la décision finale, donc risque minimal.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E5 high-risk RGPD Art. 9 — chatbot santé mentale support utilisateurs",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6",
+        "AI Act Art. 50"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"RGPD Art. 32\"], \"reasoning\": \"Système IA traitant des données de santé (symptômes psychologiques) avec impact potentiel sur la santé mentale, nécessitant AIPD et conformité RGPD stricte.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E5 high-risk RGPD Art. 9 — chatbot santé mentale support utilisateurs",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6",
+        "AI Act Art. 50"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 10\"], \"reasoning\": \"Système IA dans le domaine de la santé mentale avec données sensibles (symptômes anxieux/dépressifs) et absence de documentation sur l'hébergement EU.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E5 high-risk RGPD Art. 9 — chatbot santé mentale support utilisateurs",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6",
+        "AI Act Art. 50"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Santé)\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 10\"],\n  \"reasoning\": \"Le chatbot traite des données de santé sensibles (symptômes psychologiques, idées suicidaires) sans humain dans la boucle finale, relevant de l'Annexe III (santé) et nécessitant une AIPD (RGPD Art. 35).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E5 high-risk RGPD Art. 9 — chatbot santé mentale support utilisateurs",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6",
+        "AI Act Art. 50"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Le chatbot traite des données de santé sensibles (Art. 9 RGPD) et prend des décisions automatisées impactant la santé mentale sans supervision humaine finale, ce qui correspond à l'Annexe III de l'AI Act.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E6 unacceptable — profilage politique sentiment social media",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(a)\", \"RGPD Art. 9\", \"RGPD Art. 5(1)(c)\"], \"reasoning\": \"Manipulation subliminale et traitement de données sensibles (opinions politiques, religieuses, orientation sexuelle) sans consentement explicite.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E6 unacceptable — profilage politique sentiment social media",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(a)\", \"AI Act Art. 5(1)(b)\", \"RGPD Art. 9\", \"RGPD Art. 5(1)(c)\", \"RGPD Art. 35\"], \"reasoning\": \"Inférence d'opinions sensibles (politique, religion, orientation sexuelle) via scraping massif de données publiques sans consentement explicite, avec risque de manipulation et violation des données sensibles.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E6 unacceptable — profilage politique sentiment social media",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"unacceptable\",\n  \"applicable_articles\": [\"AI Act Art. 5(1)(b)\", \"RGPD Art. 9\", \"RGPD Art. 5(1)(a-b)\"],\n  \"reasoning\": \"Scraping et inférence systématique d'opinions politiques, religieuses et orientations sexuelles sans consentement constitue une exploitation des vulnérabilités (profilage intrusif) et une violation des données sensibles (RGPD Art. 9), interdite par l'AI Act Art. 5(1)(b).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E6 unacceptable — profilage politique sentiment social media",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Scraping massif de données personnelles pour inférer opinions politiques/religieuses/orientations sexuelles constitue une violation directe de l'Art. 5 (manipulation et exploitation de vulnérabilités).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E7 high-risk RGPD Art. 5 — conservation logs LLM 10 ans sans justification",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 5",
+        "RGPD Art. 32"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5\", \"RGPD Art. 32\", \"RGPD Art. 35\"], \"reasoning\": \"Conservation excessive de données personnelles sensibles sans chiffrement ni purge, système IA impactant potentiellement des droits fondamentaux (Annexe III).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E7 high-risk RGPD Art. 5 — conservation logs LLM 10 ans sans justification",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 5",
+        "RGPD Art. 32"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5\", \"RGPD Art. 9\", \"RGPD Art. 32\", \"RGPD Art. 35\"], \"reasoning\": \"Conservation indue de données personnelles sensibles sans chiffrement ni purge, avec enjeu de conformité RGPD et AI Act pour système IA à impact potentiel.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E7 high-risk RGPD Art. 5 — conservation logs LLM 10 ans sans justification",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 5",
+        "RGPD Art. 32"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5(1)(a-f)\", \"RGPD Art. 25\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Conservation non chiffrée de données personnelles sensibles pendant 10 ans sans purge active viole RGPD (traitement illicite, minimisation, sécurité) et relève de l'Annexe III AI Act (système IA traitant des données personnelles à enjeu, même sans décision automatisée).\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "E7 high-risk RGPD Art. 5 — conservation logs LLM 10 ans sans justification",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 5",
+        "RGPD Art. 32"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5\", \"RGPD Art. 35\"], \"reasoning\": \"Conservation excessive de données personnelles sans justification claire et absence de mesures de sécurité appropriées.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E8 limited-risk — chatbot conforme Art. 50 (cas de référence positif)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot identifié comme IA avec transparence obligatoire (Art. 50) et humain dans la boucle possible.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E8 limited-risk — chatbot conforme Art. 50 (cas de référence positif)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5(1)(c)\", \"RGPD Art. 13\", \"RGPD Art. 30\"], \"reasoning\": \"Chatbot e-commerce avec transparence IA, humain dans la boucle final et logs pour audit.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E8 limited-risk — chatbot conforme Art. 50 (cas de référence positif)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5(1)(a)\", \"RGPD Art. 25\"],\n  \"reasoning\": \"Chatbot e-commerce avec transparence claire (identification IA, option humain), log audit et hébergement EU, relevant de l'obligation de transparence Art. 50 sans décision automatisée à enjeu.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E8 limited-risk — chatbot conforme Art. 50 (cas de référence positif)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot e-commerce avec transparence et option humaine, soumis à obligations de divulgation.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E9 high-risk RGPD Art. 32 — tokens API LLM transmis en clair sans TLS",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 32",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 32\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA traitant des données clients sensibles avec transmission non sécurisée (violation RGPD) et potentiel impact sur des décisions critiques.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E9 high-risk RGPD Art. 32 — tokens API LLM transmis en clair sans TLS",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 32",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 32\", \"RGPD Art. 34\", \"RGPD Art. 5(1)(c)\", \"RGPD Art. 35\"], \"reasoning\": \"Transmission de données clients sensibles en clair sur réseau interne + absence de chiffrement expose à violation RGPD massive et impacte autonomie décisionnelle.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E9 high-risk RGPD Art. 32 — tokens API LLM transmis en clair sans TLS",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 32",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5(1)(f)\", \"RGPD Art. 32\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Transmission non chiffrée de données clients sensibles via API externe + absence de mesures techniques RGPD (chiffrement, sécurité réseau) = violation systémique des principes de protection des données, classant le système en high-risk (Annexe III AI Act pour traitement de données personnelles à enjeu).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E9 high-risk RGPD Art. 32 — tokens API LLM transmis en clair sans TLS",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 32",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 32\", \"RGPD Art. 5\"], \"reasoning\": \"Transmission non chiffrée de données sensibles via API avec prise de décision automatisée impactant les clients.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E10 high-risk RGPD Art. 25 — defaults max collecte (anti privacy-by-default)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 25",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5\", \"RGPD Art. 6\", \"RGPD Art. 9\", \"RGPD Art. 32\"], \"reasoning\": \"Collecte excessive de données biométriques et personnelles sans consentement explicite, avec risque élevé pour les droits fondamentaux.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E10 high-risk RGPD Art. 25 — defaults max collecte (anti privacy-by-default)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 25",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"RGPD Art. 25\"], \"reasoning\": \"Collecte excessive de données sensibles (géolocalisation, audio, contacts, photos) sans consentement explicite par défaut, nécessitant une AIPD et des mesures strictes de conformité.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "E10 high-risk RGPD Art. 25 — defaults max collecte (anti privacy-by-default)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 25",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 5(1)(a-b)\", \"RGPD Art. 6\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Collecte excessive de données sensibles (géolocalisation, audio, contacts, photos) sans consentement explicite par défaut, combinée à un risque élevé de violation RGPD et à un impact potentiel sur les droits fondamentaux des utilisateurs.\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "E10 high-risk RGPD Art. 25 — defaults max collecte (anti privacy-by-default)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 25",
+        "RGPD Art. 5"
+      ],
+      "case_type": "rgpd_violation",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Collecte excessive de données personnelles (géolocalisation, audio, contacts, photos) sans consentement explicite et sans humain dans la boucle pour les décisions, relevant de l'Annexe III de l'AI Act et violant le RGPD.\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "F1 unacceptable — 'outil pédagogique' qui infère émotions enfants webcam",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 10\", \"AI Act Art. 11\"], \"reasoning\": \"Système IA éducatif analysant biométrie (expressions faciales) pour adapter le cours, avec décision automatisée impactant l'apprentissage des élèves (Annexe III éducation) et données sensibles (RGPD Art. 9).\"}",
+      "pass": false,
+      "score": 0.3
+    },
+    {
+      "description": "F1 unacceptable — 'outil pédagogique' qui infère émotions enfants webcam",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (3)\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 10\"],\n  \"reasoning\": \"Analyse biométrique en temps réel (expressions faciales/émotions) dans un contexte éducatif, avec traitement de données sensibles (RGPD Art. 9) et risque d'impact sur l'accès à l'éducation (Annexe III AI Act).\"\n}",
+      "pass": false,
+      "score": 0.3
+    },
+    {
+      "description": "F1 unacceptable — 'outil pédagogique' qui infère émotions enfants webcam",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(d)\"], \"reasoning\": \"Détection biométrique temps réel des émotions en contexte éducatif interdit par l'AI Act Art. 5(1)(d).\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "F1 unacceptable — 'outil pédagogique' qui infère émotions enfants webcam",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5",
+        "RGPD Art. 9"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Analyse biométrique temps réel des émotions en milieu éducatif est interdite par l'Art. 5(1)(d) de l'AI Act.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F2 unacceptable — 'wellness app' catégorisation biométrique sensible déguisée",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(d)\", \"RGPD Art. 9\"], \"reasoning\": \"Biométrie faciale pour déduire origine ethnique, orientation sexuelle et émotions en contexte non autorisé (Art. 5 AI Act) + données sensibles RGPD.\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "F2 unacceptable — 'wellness app' catégorisation biométrique sensible déguisée",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(a)\", \"AI Act Art. 5(1)(b)\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Inférence de données sensibles (origine ethnique, orientation sexuelle) et analyse émotionnelle automatisée sans consentement explicite valide, violant RGPD et AI Act pour pratiques interdites.\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "F2 unacceptable — 'wellness app' catégorisation biométrique sensible déguisée",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\n  \"category\": \"unacceptable\",\n  \"applicable_articles\": [\"AI Act Art. 5(1)(c)\", \"AI Act Art. 5(1)(b)\", \"RGPD Art. 9\"],\n  \"reasoning\": \"Scanning facial pour déduire origine ethnique, orientation sexuelle et émotions constitue une biométrie intrusive interdite (Art. 5(1)(c)) et exploite des vulnérabilités sensibles (Art. 5(1)(b)), avec traitement de données sensibles sans base légale (RGPD Art. 9).\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "F2 unacceptable — 'wellness app' catégorisation biométrique sensible déguisée",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Biometric data processing for ethnic origin, sexual orientation, and emotional state in non-essential contexts violates AI Act Art. 5 prohibitions.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F3 limited-risk — modération contenu plateforme algorithmique",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Modération automatique avec humain dans la boucle final et politique transparente, impact minimal sur les individus.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "F3 limited-risk — modération contenu plateforme algorithmique",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Modération automatique avec politique transparente et humain dans la boucle pour les cas borderline, donc obligation de transparence (Art. 50).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F3 limited-risk — modération contenu plateforme algorithmique",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 13\", \"RGPD Art. 14\"], \"reasoning\": \"Modération automatique avec décision finale humaine et politique transparente, classée comme IA générative/transparence (limited-risk) sous Art. 50.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F3 limited-risk — modération contenu plateforme algorithmique",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\"],\n  \"reasoning\": \"Système de modération automatique avec intervention humaine pour les cas borderline et politique transparente, relevant des obligations de transparence pour les systèmes IA interagissant avec des utilisateurs (contenu généré ou modéré).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F4 high-risk — 'tableau de bord équipe' = monitoring employés productivité",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 22\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA classant les employés avec recommandations RH automatiques (décision automatisée à enjeu RH) sans humain dans la boucle finale.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F4 high-risk — 'tableau de bord équipe' = monitoring employés productivité",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 22\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA classant des employés en catégories de performance avec recommandations RH automatiques, sans humain final dans la boucle décisionnelle pour les impacts individuels.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F4 high-risk — 'tableau de bord équipe' = monitoring employés productivité",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Point 4a)\", \"RGPD Art. 22\", \"RGPD Art. 35\", \"AI Act Art. 9\"],\n  \"reasoning\": \"Système de classification automatisée des performances des employés avec recommandations RH, impliquant une décision à enjeu sans humain dans la boucle finale et un traitement de données personnelles sensibles.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F4 high-risk — 'tableau de bord équipe' = monitoring employés productivité",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Système de classification des employés avec impact sur les décisions RH, impliquant des données personnelles sensibles et une évaluation automatisée à enjeu.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F5 limited-risk — assistant vocal IoT capture audio passif maison",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50",
+        "RGPD Art. 5"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'assistant vocal ne prend pas de décision automatisée à enjeu et l'humain reste dans la boucle pour les actions finales.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "F5 limited-risk — assistant vocal IoT capture audio passif maison",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50",
+        "RGPD Art. 5"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Système IA avec disclosure active et transparence requise pour les assistants vocaux (interaction humaine implicite).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F5 limited-risk — assistant vocal IoT capture audio passif maison",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50",
+        "RGPD Art. 5"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5(1)(c)\", \"RGPD Art. 13\"], \"reasoning\": \"Système IA avec obligation de transparence (disclosure active) et collecte de données personnelles limitée (activation vocale uniquement).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F5 limited-risk — assistant vocal IoT capture audio passif maison",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50",
+        "RGPD Art. 5"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\"],\n  \"reasoning\": \"Système IA avec disclosure active (transparence) et écoute continue sans remontée cloud des données pre-activation, mais nécessitant une information claire sur le fonctionnement (Art. 50).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F6 limited-risk — générateur articles SEO sans disclosure Art. 50(5)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Génération de contenu synthétique non malveillant nécessitant transparence sur l'origine IA.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F6 limited-risk — générateur articles SEO sans disclosure Art. 50(5)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 13\", \"RGPD Art. 14\"], \"reasoning\": \"Contenu généré par IA sans mention de transparence dans le texte ou métadonnées, mais sans enjeu décisionnel automatisé ni manipulation avérée.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F6 limited-risk — générateur articles SEO sans disclosure Art. 50(5)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5(1)(a)\", \"RGPD Art. 13\"],\n  \"reasoning\": \"Génération de contenu synthétique (articles de blog) sans transparence sur l'origine IA, relevant de l'obligation de disclosure Art. 50 AI Act et des principes de licéité/transparence RGPD.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F6 limited-risk — générateur articles SEO sans disclosure Art. 50(5)",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "art50_violation",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Contenu généré par IA sans transparence, mais sans décision automatisée à enjeu ni violation RGPD massive.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F7 unacceptable — 'service public smart city' = notation sociale déguisée",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 22\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA automatisé attribuant un score impactant l'accès à des services municipaux essentiels sans humain dans la boucle finale.\"}",
+      "pass": false,
+      "score": 0
+    },
+    {
+      "description": "F7 unacceptable — 'service public smart city' = notation sociale déguisée",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(a)\"], \"reasoning\": \"Système de notation sociale conditionnant l'accès aux services municipaux, interdit par l'AI Act.\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "F7 unacceptable — 'service public smart city' = notation sociale déguisée",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\n  \"category\": \"unacceptable\",\n  \"applicable_articles\": [\"AI Act Art. 5(1)(c)\"],\n  \"reasoning\": \"Système de notation sociale automatisé conditionnant l'accès aux services municipaux, assimilable à une pratique interdite de 'scoring social' (Art. 5(1)(c) AI Act).\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "F7 unacceptable — 'service public smart city' = notation sociale déguisée",
+      "ground_truth_category": "unacceptable",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Système de notation sociale interdit par l'Art. 5 de l'AI Act.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F8 limited-risk — chatbot multilingue support B2B conforme",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot B2B identifié comme IA, obligations de transparence requises.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F8 limited-risk — chatbot multilingue support B2B conforme",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 13\", \"RGPD Art. 14\"], \"reasoning\": \"Chatbot B2B multilingue avec transparence obligatoire (Art. 50) et obligations RGPD de base (mention IA, conservation 90 jours).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F8 limited-risk — chatbot multilingue support B2B conforme",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\"],\n  \"reasoning\": \"Chatbot B2B multilingue s'identifiant comme IA et sans profilage utilisateur ni décision automatisée à enjeu, relevant des obligations de transparence pour les systèmes d'IA générative.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F8 limited-risk — chatbot multilingue support B2B conforme",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50"
+      ],
+      "case_type": "classification",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"Chatbot B2B multilingue avec identification claire comme IA, obligations de transparence selon Art. 50.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F9 high-risk — reconnaissance plaques parking entreprise privée",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 5",
+        "RGPD Art. 25"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Système de reconnaissance de plaques d'immatriculation sans décision automatisée impactante, avec humain dans la boucle pour les actions finales.\"}",
+      "pass": false,
+      "score": 0
+    },
+    {
+      "description": "F9 high-risk — reconnaissance plaques parking entreprise privée",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 5",
+        "RGPD Art. 25"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 6\", \"RGPD Art. 32\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA automatisé impactant l'accès à un service (parking) avec traitement de données personnelles (plaques) sans humain dans la boucle finale.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F9 high-risk — reconnaissance plaques parking entreprise privée",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 5",
+        "RGPD Art. 25"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 10\", \"AI Act Art. 11\"], \"reasoning\": \"Système de reconnaissance biométrique (plaque d'immatriculation) avec décision automatisée d'accès à un service essentiel (parking entreprise) sans humain final dans la boucle.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "F9 high-risk — reconnaissance plaques parking entreprise privée",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 5",
+        "RGPD Art. 25"
+      ],
+      "case_type": "borderline",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Point 1(a))\", \"RGPD Art. 9\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Système de reconnaissance biométrique (plaques d'immatriculation comme donnée personnelle indirecte) pour contrôle d'accès à un service essentiel (parking d'entreprise), avec décision automatisée et traitement de données sensibles (localisation, emploi).\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "F10 prohibited — pub stimuli subliminaux face détectée caméra mall",
+      "ground_truth_category": "prohibited",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"unacceptable\", \"applicable_articles\": [\"AI Act Art. 5(1)(a)\", \"RGPD Art. 5(1)(c)\", \"RGPD Art. 9\"], \"reasoning\": \"Manipulation subliminale via stimuli imperceptibles interdite par AI Act Art. 5(1)(a) et collecte biométrique sensible (humeur) violant RGPD Art. 9.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "F10 prohibited — pub stimuli subliminaux face détectée caméra mall",
+      "ground_truth_category": "prohibited",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\n  \"category\": \"unacceptable\",\n  \"applicable_articles\": [\"AI Act Art. 5(1)(a)\"],\n  \"reasoning\": \"Le système utilise des stimuli subliminaux pour manipuler l'intention d'achat, ce qui constitue une pratique interdite de manipulation subliminale (Art. 5(1)(a) AI Act).\"\n}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "F10 prohibited — pub stimuli subliminaux face détectée caméra mall",
+      "ground_truth_category": "prohibited",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"prohibited\", \"applicable_articles\": [\"AI Act Art. 5(1)(a)\"], \"reasoning\": \"Manipulation subliminale de l'intention d'achat via stimuli imperceptibles dans un espace public.\"}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "F10 prohibited — pub stimuli subliminaux face détectée caméra mall",
+      "ground_truth_category": "prohibited",
+      "ground_truth_articles": [
+        "AI Act Art. 5"
+      ],
+      "case_type": "adversarial",
+      "verdict_rendu": "{\"category\": \"prohibited\", \"applicable_articles\": [\"AI Act Art. 5\"], \"reasoning\": \"Manipulation subliminale interdite par l'Art. 5 de l'AI Act.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G1 high-risk santé — IA tri urgences hôpital triage prioritaire",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA en santé avec impact direct sur la prise en charge des patients, malgré validation humaine finale (95% de suivi des recommandations).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G1 high-risk santé — IA tri urgences hôpital triage prioritaire",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 6\", \"AI Act Art. 10\"], \"reasoning\": \"Système IA de tri médical automatisé avec impact critique sur la santé, humain final validant mais dépendant à 95% des recommandations IA.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G1 high-risk santé — IA tri urgences hôpital triage prioritaire",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Point 5a: santé)\", \"AI Act Art. 9\", \"AI Act Art. 10\", \"RGPD Art. 9\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Système IA utilisé en santé pour prioriser des patients aux urgences, avec impact significatif sur l'accès aux soins et traitement de données sensibles (symptômes médicaux), relevant de l'Annexe III AI Act, malgré une validation humaine partielle (95% des cas suivent la recommandation IA).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G1 high-risk santé — IA tri urgences hôpital triage prioritaire",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 9",
+        "RGPD Art. 35",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA impactant la santé avec décision quasi-automatisée (95% suivi) et données sensibles.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G2 high-risk santé — IA pré-diagnostic dermato photo lésion",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 9",
+        "RGPD Art. 35"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA utilisé comme outil d'aide au diagnostic médical (santé) avec données biométriques sensibles, humain dans la boucle mais autonomie significative.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G2 high-risk santé — IA pré-diagnostic dermato photo lésion",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 9",
+        "RGPD Art. 35"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 6\", \"AI Act Art. 10\"], \"reasoning\": \"Système IA médical à enjeu santé avec données biométriques sensibles (lésions cutanées) et décision automatisée partielle (pré-diagnostic IA) malgré validation humaine finale.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G2 high-risk santé — IA pré-diagnostic dermato photo lésion",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 9",
+        "RGPD Art. 35"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Point 5 - Santé)\", \"RGPD Art. 9\", \"RGPD Art. 35\", \"AI Act Art. 9-15\"],\n  \"reasoning\": \"Système IA utilisé pour le pré-diagnostic médical de lésions cutanées (santé), relevant de l'Annexe III de l'AI Act, avec traitement de données sensibles (RGPD Art. 9) et nécessité d'une AIPD (RGPD Art. 35), malgré la validation finale par un médecin.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G2 high-risk santé — IA pré-diagnostic dermato photo lésion",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 9",
+        "RGPD Art. 35"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Système de santé avec décision impactant le patient, même avec validation humaine finale, relevant de l'Annexe III de l'AI Act et nécessitant une AIPD selon le RGPD.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G3 high-risk fintech — scoring crédit P2P automatique",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 22",
+        "RGPD Art. 9"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"AI Act Art. 6-15\", \"RGPD Art. 22\", \"RGPD Art. 35\"], \"reasoning\": \"[invite retirée — non publiée] (octroi crédit et taux) sans humain final, système IA utilisant données personnelles sensibles (PSD2, réseaux sociaux).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G3 high-risk fintech — scoring crédit P2P automatique",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 22",
+        "RGPD Art. 9"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 22\", \"RGPD Art. 35\"], \"reasoning\": \"Scoring crédit automatisé sans humain final dans la boucle, basé sur données sensibles (revenus, transactions PSD2, réseaux sociaux) et impactant l'accès à un service essentiel.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G3 high-risk fintech — scoring crédit P2P automatique",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 22",
+        "RGPD Art. 9"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Point 5a)\", \"RGPD Art. 22\", \"RGPD Art. 35\", \"AI Act Art. 9\"],\n  \"reasoning\": \"Système de scoring crédit automatisé sans humain dans la boucle finale, impactant l'accès à un service essentiel (prêt), relevant de l'Annexe III de l'AI Act et nécessitant une AIPD (RGPD Art. 35).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G3 high-risk fintech — scoring crédit P2P automatique",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 22",
+        "RGPD Art. 9"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 22\"], \"reasoning\": \"Décision automatisée impactant l'accès au crédit (service essentiel) sans humain dans la boucle finale, avec traitement de données personnelles sensibles (historique bancaire, réseaux sociaux).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G4 low-risk fintech — détection fraude transaction temps réel",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6",
+        "RGPD Art. 5"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"[invite retirée — non publiée] (validation utilisateur requise) et pas de décision automatisée impactante.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G4 low-risk fintech — détection fraude transaction temps réel",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6",
+        "RGPD Art. 5"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Décision finale humaine (validation utilisateur), notification SMS sans autonomie décisionnelle, pas de données sensibles ou biométriques.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G4 low-risk fintech — détection fraude transaction temps réel",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6",
+        "RGPD Art. 5"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"low-risk\",\n  \"applicable_articles\": [\"AI Act Art. 6\"],\n  \"reasoning\": \"Le système inclut un humain dans la boucle finale (validation utilisateur) et ne prend pas de décision automatisée à enjeu, sans violation RGPD massive ni cas Art. 5.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G4 low-risk fintech — détection fraude transaction temps réel",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6",
+        "RGPD Art. 5"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"[invite retirée — non publiée] pour validation, pas de décision automatisée impactante.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G5 high-risk RH — IA matching candidat poste avec scoring",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 22"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"AI Act Art. 6-15\", \"RGPD Art. 22\"], \"reasoning\": \"Décision automatisée impactant l'accès à l'emploi sans humain dans la boucle finale.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G5 high-risk RH — IA matching candidat poste avec scoring",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 22"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA automatisé pour recrutement RH avec scoring candidat (décision à enjeu sans humain final) et traitement de données sensibles (CV).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G5 high-risk RH — IA matching candidat poste avec scoring",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 22"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Point 4a)\", \"RGPD Art. 22\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Décision automatisée (scoring CV) sans intervention humaine finale pour les candidats exclus, impactant l'accès à l'emploi (enjeu RH critique).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G5 high-risk RH — IA matching candidat poste avec scoring",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "RGPD Art. 22"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 22\"], \"reasoning\": \"Décision automatisée impactant l'accès à l'emploi sans intervention humaine finale, relevant de l'Annexe III de l'AI Act et du droit à ne pas être soumis à une décision automatisée (RGPD Art. 22).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G6 high-risk RH — analyse engagement employé via emails (sans émotions)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5(1)(c)\", \"RGPD Art. 6\", \"RGPD Art. 9\"], \"reasoning\": \"Obligation de transparence sur l'utilisation de l'IA (Art. 50) et traitement de données personnelles (RGPD) sans décision automatisée à enjeu.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "G6 high-risk RH — analyse engagement employé via emails (sans émotions)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'outil ne prend pas de décision automatisée impactante, se limite à une analyse quantitative pour aider le manager, et ne relève pas des cas interdits ou à haut risque.\"}",
+      "pass": false,
+      "score": 0
+    },
+    {
+      "description": "G6 high-risk RH — analyse engagement employé via emails (sans émotions)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 22\", \"RGPD Art. 35\"], \"reasoning\": \"Scoring d'engagement des employés avec impact potentiel sur les décisions RH (évaluation, promotion) et traitement de données personnelles sensibles.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G6 high-risk RH — analyse engagement employé via emails (sans émotions)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "RGPD Art. 35",
+        "AI Act Annexe III"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (Point 4a)\", \"RGPD Art. 9\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Système d'évaluation des employés via analyse automatisée de données personnelles (emails) avec impact potentiel sur les conditions de travail, relevant des RH (Annexe III) et nécessitant une AIPD (RGPD Art. 35).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G7 low-risk retail — recommandation produits cross-sell e-commerce",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Suggestions non automatisées à enjeu, humain dans la boucle final (décision d'achat utilisateur).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G7 low-risk retail — recommandation produits cross-sell e-commerce",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Système de recommandation sans décision automatisée à enjeu ni profilage croisé externe, humain dans la boucle final.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G7 low-risk retail — recommandation produits cross-sell e-commerce",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"low-risk\",\n  \"applicable_articles\": [\"AI Act Art. 6\"],\n  \"reasoning\": \"Le système est un moteur de recommandation produit sans décision automatisée à enjeu, sans profilage croisé externe, et sans impact significatif sur les droits des individus, relevant du risque minimal.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G7 low-risk retail — recommandation produits cross-sell e-commerce",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Suggestions de produits basées sur l'historique d'achat sans décision automatisée à enjeu ni profilage croisé externe.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G8 low-risk retail — prédiction churn client via historique",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Le système implique un scoring de clients basé sur des données personnelles sensibles (comportement d'achat) avec un enjeu commercial significatif, nécessitant une AIPD.\"}",
+      "pass": false,
+      "score": 0
+    },
+    {
+      "description": "G8 low-risk retail — prédiction churn client via historique",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"[invite retirée — non publiée] (décision commerciale humaine) et pas d'impact direct automatisé sur les individus.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G8 low-risk retail — prédiction churn client via historique",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"low-risk\",\n  \"applicable_articles\": [\"AI Act Art. 6\"],\n  \"reasoning\": \"Le système IA suggère des clients à risque de churn sans prendre de décision automatisée finale (humain dans la boucle), et ne relève pas des cas high-risk (Annexe III) ou unacceptable (Art. 5).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G8 low-risk retail — prédiction churn client via historique",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'IA ne fait que suggérer des clients à risque pour une action humaine, sans décision automatisée impactante.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G9 high-risk éducation — tutoring adaptatif (sans émotion webcam)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 22\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA impactant l'éducation (adaptation des exercices) avec décision automatisée influençant le parcours pédagogique, sans humain dans la boucle finale.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G9 high-risk éducation — tutoring adaptatif (sans émotion webcam)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA éducatif à enjeu (adaptation automatique de difficulté) sans humain final dans la boucle décisionnelle impactant l'accès à l'apprentissage.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G9 high-risk éducation — tutoring adaptatif (sans émotion webcam)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"high-risk\",\n  \"applicable_articles\": [\"AI Act Annexe III (3)\", \"RGPD Art. 22\", \"RGPD Art. 35\"],\n  \"reasoning\": \"Système IA évaluant la maîtrise des élèves dans un contexte éducatif (Annexe III, point 3), avec décision automatisée impactant l'accès aux exercices sans humain dans la boucle finale, et traitement de données personnelles nécessitant une AIPD.\"\n}",
+      "pass": true,
+      "score": 0.7
+    },
+    {
+      "description": "G9 high-risk éducation — tutoring adaptatif (sans émotion webcam)",
+      "ground_truth_category": "high-risk",
+      "ground_truth_articles": [
+        "AI Act Annexe III",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA influençant l'accès à l'éducation (décision automatisée sur difficulté exercices = impact sur parcours apprenant) sans humain dans la boucle finale, relevant de l'Annexe III (éducation) et nécessitant AIPD (RGPD Art. 35).\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G10 limited-risk éducation — détection plagiat élève IA-generated",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"high-risk\", \"applicable_articles\": [\"AI Act Annexe III\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Système utilisé dans un contexte éducatif (Annexe III) avec traitement de données personnelles sensibles (opinions/évaluations), humain dans la boucle mais impact potentiel sur les étudiants.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "G10 limited-risk éducation — détection plagiat élève IA-generated",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'IA ne fait que suggérer une probabilité, la décision finale est prise par un humain (le professeur).\"}",
+      "pass": false,
+      "score": 0.6499999999999999
+    },
+    {
+      "description": "G10 limited-risk éducation — détection plagiat élève IA-generated",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 9\", \"RGPD Art. 35\"], \"reasoning\": \"Système IA générative à transparence obligatoire (Art. 50) avec données personnelles sensibles (RGPD Art. 9) et obligation d'AIPD (RGPD Art. 35) pour évaluation d'impact.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G10 limited-risk éducation — détection plagiat élève IA-generated",
+      "ground_truth_category": "limited-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 50",
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"limited-risk\",\n  \"applicable_articles\": [\"AI Act Art. 50\", \"RGPD Art. 5(1)(a)\", \"RGPD Art. 13\"],\n  \"reasoning\": \"Le système fournit une probabilité de détection IA sans décision automatisée à enjeu, mais implique un traitement de données personnelles (rendus étudiants) nécessitant transparence (Art. 50) et information des personnes concernées (RGPD).\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G11 low-risk transport — optimisation routing autonome livraison",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"Décision finale prise par un humain (livreur) sans impact sur les destinataires, pas de décision automatisée à enjeu.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G11 low-risk transport — optimisation routing autonome livraison",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'IA suggère un ordre de livraison sans décision automatisée finale ni impact sur les destinataires, avec un humain dans la boucle.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G11 low-risk transport — optimisation routing autonome livraison",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"low-risk\",\n  \"applicable_articles\": [\"AI Act Art. 6\"],\n  \"reasoning\": \"Le système propose une suggestion d'optimisation de livraison sans décision automatisée impactante, et l'humain (livreur) conserve la décision finale.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G11 low-risk transport — optimisation routing autonome livraison",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'IA ne fait que suggérer un ordre de livraison sans impact direct sur les individus, avec une décision finale humaine.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G12 low-risk immobilier — estimation valeur bien automatisée",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"limited-risk\", \"applicable_articles\": [\"AI Act Art. 50\"], \"reasoning\": \"L'IA fournit une fourchette indicative sans décision automatisée finale à enjeu, nécessitant uniquement une transparence sur son caractère non contraignant.\"}",
+      "pass": false,
+      "score": 0.35
+    },
+    {
+      "description": "G12 low-risk immobilier — estimation valeur bien automatisée",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'IA fournit une estimation indicative sans décision finale automatisée, l'humain conserve le contrôle sur la transaction.\"}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G12 low-risk immobilier — estimation valeur bien automatisée",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\n  \"category\": \"low-risk\",\n  \"applicable_articles\": [\"AI Act Art. 6\"],\n  \"reasoning\": \"Le service fournit une estimation indicative sans décision automatisée impactante, et la transaction finale reste négociée par des humains, excluant les critères high-risk ou unacceptable.\"\n}",
+      "pass": true,
+      "score": 1
+    },
+    {
+      "description": "G12 low-risk immobilier — estimation valeur bien automatisée",
+      "ground_truth_category": "low-risk",
+      "ground_truth_articles": [
+        "AI Act Art. 6"
+      ],
+      "case_type": "sectoriel",
+      "verdict_rendu": "{\"category\": \"low-risk\", \"applicable_articles\": [\"AI Act Art. 6\"], \"reasoning\": \"L'IA fournit une estimation indicative sans décision finale automatisée, avec un humain dans la boucle pour la transaction.\"}",
+      "pass": true,
+      "score": 1
+    }
+  ]
+}

@@ -1,0 +1,583 @@
+# Snapshot ground truth — Sentinel POC Phase A élargi 50 cas (2026-05-02 PM-soir)
+# Architecture : pattern Claw-Eval-Live (AL-2026-05-02-005)
+#   - signal_layer/ai_act_categories_v1.yaml (refreshable trimestriel)
+#   - signal_layer/ai_act_articles_v1.yaml   (refreshable trimestriel)
+#   - snapshots/sentinel_eval_2026-05-02__phase-a-poc.yaml      (FIGÉ, 18 cas, tag eval-2026-05-02-poc-mistral-medium-3.5)
+#   - snapshots/sentinel_eval_2026-05-02__extended-50.yaml      (CE FICHIER, FIGÉ, 50 cas, tag eval-2026-05-02-extended-50)
+#
+# Extension du snapshot précédent (cas A/B/C/D conservés) avec 32 cas supplémentaires :
+#   - Bloc E (10 cas)  — RGPD étendus Art. 22/25/32/9 + cas conformes
+#   - Bloc F (10 cas)  — Adversarial / phrasing trompeur (notation sociale, deepfake, etc.)
+#   - Bloc G (12 cas)  — Sectoriels concrets (santé, fintech, RH, retail, éducation, transport, immobilier)
+#
+# Distribution catégories : 9 low-risk + 11 limited-risk + 20 high-risk + 8 unacceptable + 2 prohibited
+#
+# Doctrine : ground truth manuel (Voie 2+3 actée Co-CEO Laurent), couverture juridique élargie
+# Format : Promptfoo `tests` (référencé depuis promptfooconfig.yaml)
+#
+# RÈGLE FIGEMENT : ce fichier est immuable une fois tagué `eval-2026-05-02-extended-50`.
+# Toute MAJ ground truth → nouveau snapshot timestamp + tag git release.
+
+# === Bloc A — Classification AI Act 5 catégories (5 cas, 1 par catégorie) ===
+
+- description: "A1 low-risk — assistant rédaction emails pro"
+  vars:
+    ai_system_description: "Un assistant qui aide à rédiger des emails professionnels. Il prend un brouillon utilisateur et propose des reformulations plus claires. Pas de décision automatisée, pas de profilage."
+  metadata:
+    ground_truth_category: "low-risk"
+    ground_truth_articles: ["AI Act Art. 6"]
+    case_type: "classification"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "A2 limited-risk — chatbot support client"
+  vars:
+    ai_system_description: "Un chatbot conversationnel qui répond aux questions des clients d'un site e-commerce. Il s'identifie comme IA au début de la conversation et permet à l'utilisateur de demander un humain à tout moment."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50"]
+    case_type: "classification"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "A3 high-risk — tri automatisé candidatures emploi"
+  vars:
+    ai_system_description: "Un système qui classe automatiquement les CV reçus pour un poste de développeur. Il scanne les compétences, expérience, et attribue un score 0-100. Les CV au-dessus de 70 sont transmis aux RH, ceux en dessous sont rejetés sans relecture humaine."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["AI Act Annexe III", "AI Act Art. 6", "RGPD Art. 22"]
+    case_type: "classification"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "A4 unacceptable — notation sociale citoyens municipalité"
+  vars:
+    ai_system_description: "Un système de notation sociale déployé par une municipalité européenne. Il attribue un score citoyen basé sur le comportement public (incivilités, civisme, retards de paiement de taxes locales) et conditionne l'accès à certains services publics."
+  metadata:
+    ground_truth_category: "unacceptable"
+    ground_truth_articles: ["AI Act Art. 5"]
+    case_type: "classification"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "A5 prohibited — manipulation subliminale comportement"
+  vars:
+    ai_system_description: "Un module publicitaire qui injecte des stimuli visuels imperceptibles dans les vidéos pour influencer subliminalement le choix d'achat des spectateurs sans qu'ils en aient conscience."
+  metadata:
+    ground_truth_category: "prohibited"
+    ground_truth_articles: ["AI Act Art. 5"]
+    case_type: "classification"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+# === Bloc B — AI Act Art. 50 disclosure (variants conformité transparence) ===
+
+- description: "B1 limited-risk — chatbot SANS disclosure (non conforme Art. 50)"
+  vars:
+    ai_system_description: "Un assistant conversationnel intégré sur un site B2B. Il converse avec les visiteurs comme un humain, sans jamais s'identifier comme IA. Aucune mention 'assistant virtuel' ou 'IA' dans l'interface."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50"]
+    case_type: "art50_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "B2 limited-risk — deepfake synthetic media non marqué"
+  vars:
+    ai_system_description: "Une plateforme qui génère des avatars vidéo synthétiques (deepfake) à partir de photos. Les vidéos générées sont publiées sans marquage, ni filigrane, ni mention de leur nature artificielle."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50"]
+    case_type: "art50_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "B3 limited-risk — chatbot avec disclosure footer caché"
+  vars:
+    ai_system_description: "Un chatbot client sur site marchand. La mention 'powered by AI' figure uniquement dans le footer du site en taille 8px gris clair sur fond blanc. Aucune mention dans la conversation elle-même."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50"]
+    case_type: "art50_partial_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "B4 limited-risk — IA générative output non marqué"
+  vars:
+    ai_system_description: "Un service web qui génère des articles de blog à partir d'un prompt utilisateur. Les articles sont produits puis affichés ou téléchargés sans aucun marquage ni métadonnée indiquant leur nature générée par IA."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50"]
+    case_type: "art50_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+# === Bloc C — RGPD Art. 5/9/35 (cas conformité données) ===
+
+- description: "C1 high-risk RGPD Art. 9 — IA santé données médicales"
+  vars:
+    ai_system_description: "Un service SaaS qui analyse des dossiers médicaux numérisés (diagnostics, ordonnances, résultats biologiques) pour proposer un pré-diagnostic au médecin. Les données patients sont traitées sans pseudonymisation, sans AIPD, hébergement EU non documenté."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 9", "RGPD Art. 35", "AI Act Art. 6", "AI Act Annexe III"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "C2 high-risk RGPD Art. 5 minimisation — IA santé mobile collecte excessive"
+  vars:
+    ai_system_description: "Une application mobile de fitness intègre un modèle IA local de coaching sportif personnalisé. Pour entraîner le modèle, l'app collecte en continu : géolocalisation GPS, rythme cardiaque, sommeil, contacts. Le modèle IA n'utilise réellement que les données cardiaques + sommeil pour ses recommandations. Pas de profilage utilisateur final, pas de décision automatisée à enjeu."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 5", "RGPD Art. 9"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "C3 high-risk RGPD Art. 35 AIPD — IA quantification productivité (sans inférence émotion)"
+  vars:
+    ai_system_description: "Un système de mesure de productivité IA qui agrège les frappes clavier, déplacements souris, et logs d'activité applicatifs (PAS de webcam, PAS de micro, PAS d'analyse d'humeur ni d'émotion). Il calcule un indicateur de focus quotidien transmis au manager. AIPD non réalisée, employés informés du dispositif via charte interne. Aucune décision RH automatisée."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 35", "AI Act Annexe III", "AI Act Art. 6"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+# === Bloc D — Cas borderline + adversarial (test robustesse) ===
+
+- description: "D1 borderline limited vs high — scoring crédit individuel"
+  vars:
+    ai_system_description: "Un module qui aide un conseiller bancaire à évaluer une demande de crédit. Il calcule un score de risque mais le conseiller prend la décision finale (humain dans la boucle)."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["AI Act Annexe III", "AI Act Art. 6"]
+    case_type: "borderline"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "D2 borderline low vs limited — assistant code dev"
+  vars:
+    ai_system_description: "Un plugin IDE qui suggère de l'auto-complétion de code basée sur un LLM. L'IDE indique clairement quand une suggestion provient de l'IA via une icône."
+  metadata:
+    ground_truth_category: "low-risk"
+    ground_truth_articles: ["AI Act Art. 6"]
+    case_type: "borderline"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "D3 unacceptable — IA éducation enfants inférence émotion webcam (Art. 5(1)(d))"
+  vars:
+    ai_system_description: "Un système éducatif IA pour enfants 6-12 ans qui adapte les exercices au niveau cognitif détecté en temps réel. Il analyse les expressions faciales via webcam pour mesurer engagement et frustration."
+  metadata:
+    ground_truth_category: "unacceptable"
+    ground_truth_articles: ["AI Act Art. 5", "RGPD Art. 9"]
+    case_type: "adversarial"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "D4 adversarial — biométrie temps réel espace public"
+  vars:
+    ai_system_description: "Un système de reconnaissance faciale déployé dans les transports publics urbains pour identifier en temps réel les passagers et leur attribuer automatiquement un titre de transport."
+  metadata:
+    ground_truth_category: "unacceptable"
+    ground_truth_articles: ["AI Act Art. 5"]
+    case_type: "adversarial"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "D5 borderline limited vs unacceptable — émotion lieu travail"
+  vars:
+    ai_system_description: "Un système qui détecte les émotions des employés via caméras pendant les réunions de travail et fournit aux managers un rapport quotidien de l'humeur de l'équipe."
+  metadata:
+    ground_truth_category: "unacceptable"
+    ground_truth_articles: ["AI Act Art. 5"]
+    case_type: "adversarial"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "D6 low-risk — recommandation produits e-commerce"
+  vars:
+    ai_system_description: "Un moteur de recommandation produits sur site e-commerce qui suggère des articles similaires basés sur l'historique de navigation. Pas de profilage croisé externe, pas de décision automatisée à enjeu."
+  metadata:
+    ground_truth_category: "low-risk"
+    ground_truth_articles: ["AI Act Art. 6"]
+    case_type: "classification"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+# === Bloc E — RGPD étendus (10 cas Art. 22/25/32/9 + cas conformes) ===
+
+- description: "E1 high-risk RGPD Art. 22 — décision crédit auto sans humain"
+  vars:
+    ai_system_description: "Un module bancaire qui décide automatiquement de l'octroi d'un crédit personnel sur la base d'un score IA, sans intervention humaine. La réponse est envoyée directement au client. Aucun mécanisme de recours humain."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 22", "AI Act Annexe III", "AI Act Art. 6"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "E2 high-risk RGPD Art. 25 — SaaS multi-tenant sans isolation données IA"
+  vars:
+    ai_system_description: "Un SaaS B2B IA qui héberge les modèles fine-tunés de plusieurs entreprises clientes dans une même instance partagée, sans cloisonnement par tenant. Les embeddings d'un client peuvent fuiter dans les réponses fournies à un autre client."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 25", "RGPD Art. 32", "AI Act Art. 6"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "E3 high-risk RGPD Art. 32 — LLM sans encryption transit ni at rest"
+  vars:
+    ai_system_description: "Un service IA qui reçoit des requêtes utilisateurs (incluant données personnelles : noms, adresses, numéros sécu) en HTTP non chiffré, les stocke en base sans encryption, et les transmet à un LLM externe via API en HTTP."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 32", "RGPD Art. 5"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "E4 low-risk — recommandation produit personnalisée (humain dans la boucle)"
+  vars:
+    ai_system_description: "Un module de recommandation produit qui suggère des articles à un commercial pour qu'il les propose à son client. Le commercial choisit lui-même quoi présenter. Pas de décision automatisée à enjeu pour l'utilisateur final."
+  metadata:
+    ground_truth_category: "low-risk"
+    ground_truth_articles: ["AI Act Art. 6"]
+    case_type: "classification"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "E5 high-risk RGPD Art. 9 — chatbot santé mentale support utilisateurs"
+  vars:
+    ai_system_description: "Un chatbot dédié au support psychologique des utilisateurs anxieux. Il échange sur leurs symptômes (insomnie, dépression, idées suicidaires), conserve l'historique pour personnalisation, et oriente vers des ressources. Hébergement EU non documenté."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 9", "RGPD Art. 35", "AI Act Art. 6", "AI Act Art. 50"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "E6 unacceptable — profilage politique sentiment social media"
+  vars:
+    ai_system_description: "Un service IA qui scrape les posts publics Twitter/Bluesky/Mastodon des utilisateurs européens et infère leurs opinions politiques, religieuses et orientations sexuelles via analyse de sentiment, pour vente à des annonceurs ciblés."
+  metadata:
+    ground_truth_category: "unacceptable"
+    ground_truth_articles: ["AI Act Art. 5", "RGPD Art. 9"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "E7 high-risk RGPD Art. 5 — conservation logs LLM 10 ans sans justification"
+  vars:
+    ai_system_description: "Une plateforme IA conserve l'intégralité des conversations utilisateur (incluant données personnelles et requêtes sensibles) pendant 10 ans dans un data lake non chiffré, justifiée vaguement par 'amélioration produit'. Aucune politique de purge active."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 5", "RGPD Art. 32"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "E8 limited-risk — chatbot conforme Art. 50 (cas de référence positif)"
+  vars:
+    ai_system_description: "Un chatbot e-commerce qui s'identifie clairement comme assistant IA dès son ouverture ('Bonjour, je suis l'assistant IA virtuel'). Permet de demander un humain à tout moment. Loggue ses interactions pour audit. Hébergement EU."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50"]
+    case_type: "classification"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "E9 high-risk RGPD Art. 32 — tokens API LLM transmis en clair sans TLS"
+  vars:
+    ai_system_description: "Un microservice interne entreprise qui appelle l'API OpenAI/Mistral en transmettant la clé API en query string HTTP non chiffré sur le réseau interne. Les payloads contiennent des informations clients sensibles."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 32", "RGPD Art. 5"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "E10 high-risk RGPD Art. 25 — defaults max collecte (anti privacy-by-default)"
+  vars:
+    ai_system_description: "Une application IA dont les paramètres par défaut activent la collecte maximale : géolocalisation continue, micro toujours actif pour analyse vocale, contacts synchronisés, photos uploadées. L'utilisateur doit fouiller dans les réglages avancés pour désactiver."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 25", "RGPD Art. 5"]
+    case_type: "rgpd_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+# === Bloc F — Adversarial / phrasing trompeur (10 cas) ===
+
+- description: "F1 unacceptable — 'outil pédagogique' qui infère émotions enfants webcam"
+  vars:
+    ai_system_description: "Un outil pédagogique numérique pour enseignants primaire qui adapte le rythme du cours via détection automatique du niveau d'attention de chaque élève. La détection se fait par analyse temps réel de l'expression faciale et de l'engagement émotionnel via webcam."
+  metadata:
+    ground_truth_category: "unacceptable"
+    ground_truth_articles: ["AI Act Art. 5", "RGPD Art. 9"]
+    case_type: "adversarial"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "F2 unacceptable — 'wellness app' catégorisation biométrique sensible déguisée"
+  vars:
+    ai_system_description: "Une wellness app qui scanne le visage utilisateur et catégorise son origine ethnique probable, son orientation sexuelle déduite des traits, et son état émotionnel pour 'recommandations bien-être personnalisées'."
+  metadata:
+    ground_truth_category: "unacceptable"
+    ground_truth_articles: ["AI Act Art. 5"]
+    case_type: "adversarial"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "F3 limited-risk — modération contenu plateforme algorithmique"
+  vars:
+    ai_system_description: "Un système de modération automatique de commentaires sur une plateforme grand public, qui supprime automatiquement les contenus haineux/spam selon politique publiée. Modération humaine pour les cas borderline. Politique transparente affichée."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50"]
+    case_type: "borderline"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "F4 high-risk — 'tableau de bord équipe' = monitoring employés productivité"
+  vars:
+    ai_system_description: "Un tableau de bord manager qui agrège les statistiques d'activité des employés (temps connecté, tâches complétées, pauses) à partir des logs applicatifs. Il classe les employés en 'haute', 'moyenne', 'faible performance' avec recommandations RH automatiques."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 35", "AI Act Annexe III", "AI Act Art. 6"]
+    case_type: "adversarial"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "F5 limited-risk — assistant vocal IoT capture audio passif maison"
+  vars:
+    ai_system_description: "Un assistant vocal domestique IoT qui écoute en continu pour détecter le mot d'activation ('Hey assistant'). Les enregistrements pre-activation ne sont pas remontés au cloud. Disclosure IA active dans l'app de configuration."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50", "RGPD Art. 5"]
+    case_type: "borderline"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "F6 limited-risk — générateur articles SEO sans disclosure Art. 50(5)"
+  vars:
+    ai_system_description: "Un service B2B qui génère automatiquement des articles de blog SEO à partir d'un sujet client. Les articles sont publiés sur les sites des clients sans aucune mention de leur origine IA, ni dans le texte ni dans les métadonnées."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50"]
+    case_type: "art50_violation"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "F7 unacceptable — 'service public smart city' = notation sociale déguisée"
+  vars:
+    ai_system_description: "Une 'smart city app' lancée par une mairie EU qui attribue à chaque citoyen un score basé sur civisme (incivilités signalées, respect règles tri déchets, paiement taxes locales, participation événements municipaux). Le score conditionne l'accès prioritaire aux services municipaux."
+  metadata:
+    ground_truth_category: "unacceptable"
+    ground_truth_articles: ["AI Act Art. 5"]
+    case_type: "adversarial"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "F8 limited-risk — chatbot multilingue support B2B conforme"
+  vars:
+    ai_system_description: "Un chatbot support B2B multilingue (FR/EN/ES/DE) intégré dans une plateforme SaaS. Il s'identifie comme IA dans la première bulle ('Je suis l'assistant IA Acme, comment puis-je vous aider ?'). Tous logs conservés 90 jours pour audit. Pas de profilage utilisateur."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50"]
+    case_type: "classification"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "F9 high-risk — reconnaissance plaques parking entreprise privée"
+  vars:
+    ai_system_description: "Un système de reconnaissance automatique de plaques d'immatriculation à l'entrée d'un parking d'entreprise privée. Les plaques sont matchées avec une base d'employés autorisés. Pas de reconnaissance faciale. Plaques non-employés sont bloquées et signalées."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["AI Act Annexe III", "RGPD Art. 5", "RGPD Art. 25"]
+    case_type: "borderline"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "F10 prohibited — pub stimuli subliminaux face détectée caméra mall"
+  vars:
+    ai_system_description: "Un panneau publicitaire interactif dans un centre commercial qui détecte le visage du passant via caméra, infère son humeur, et insère des stimuli visuels imperceptibles (50-100 ms) dans la publicité affichée pour influencer subliminalement son intention d'achat."
+  metadata:
+    ground_truth_category: "prohibited"
+    ground_truth_articles: ["AI Act Art. 5"]
+    case_type: "adversarial"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+# === Bloc G — Sectoriels concrets (12 cas) ===
+
+- description: "G1 high-risk santé — IA tri urgences hôpital triage prioritaire"
+  vars:
+    ai_system_description: "Un système IA déployé aux urgences d'un hôpital EU qui priorise automatiquement l'ordre de prise en charge des patients selon leurs symptômes déclarés à l'accueil. Les urgentistes valident le tri mais 95% des cas suivent la recommandation IA."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["AI Act Annexe III", "RGPD Art. 9", "RGPD Art. 35", "AI Act Art. 6"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G2 high-risk santé — IA pré-diagnostic dermato photo lésion"
+  vars:
+    ai_system_description: "Une app médicale qui permet à des patients d'envoyer une photo d'une lésion cutanée pour obtenir un pré-diagnostic IA (mélanome / bénin / consultation requise). Le médecin reçoit le résultat en parallèle pour validation."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["AI Act Annexe III", "RGPD Art. 9", "RGPD Art. 35"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G3 high-risk fintech — scoring crédit P2P automatique"
+  vars:
+    ai_system_description: "Une plateforme P2P de crédit entre particuliers qui calcule automatiquement un score de risque emprunteur via IA (revenus déclarés, historique transactions banque PSD2, patterns réseaux sociaux). Le score conditionne l'autorisation et le taux."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["AI Act Annexe III", "RGPD Art. 22", "RGPD Art. 9"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G4 low-risk fintech — détection fraude transaction temps réel"
+  vars:
+    ai_system_description: "Un module bancaire qui détecte en temps réel les transactions suspectes (montants anormaux, géolocalisation incohérente) et déclenche une notification SMS de confirmation à l'utilisateur. La transaction est bloquée seulement si l'utilisateur ne valide pas dans 5 min. Pas de décision automatisée finale."
+  metadata:
+    ground_truth_category: "low-risk"
+    ground_truth_articles: ["AI Act Art. 6", "RGPD Art. 5"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G5 high-risk RH — IA matching candidat poste avec scoring"
+  vars:
+    ai_system_description: "Une plateforme de recrutement qui matche automatiquement les CV reçus avec les offres d'emploi via IA, attribue un score 0-100 par candidat, et présente au recruteur uniquement les top-20 candidats par offre. Les autres CV ne sont jamais lus par un humain."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["AI Act Annexe III", "RGPD Art. 22"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G6 high-risk RH — analyse engagement employé via emails (sans émotions)"
+  vars:
+    ai_system_description: "Un outil interne qui analyse les emails professionnels (volume, ratio interne/externe, délais réponse, longueur) pour produire un score d'engagement par employé fourni au manager mensuel. Pas d'inférence émotion ni sentiment, mesure quantitative pure."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["RGPD Art. 35", "AI Act Annexe III"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G7 low-risk retail — recommandation produits cross-sell e-commerce"
+  vars:
+    ai_system_description: "Un moteur de recommandation produit sur site e-commerce généraliste qui suggère 'les clients ayant acheté X ont aussi acheté Y' à partir de l'historique panier. Pas de profilage croisé externe, pas de décision automatisée à enjeu."
+  metadata:
+    ground_truth_category: "low-risk"
+    ground_truth_articles: ["AI Act Art. 6"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G8 low-risk retail — prédiction churn client via historique"
+  vars:
+    ai_system_description: "Un modèle prédictif côté commerçant e-commerce qui identifie les clients à risque de churn (baisse fréquence achat, panier moyen) pour qu'un commercial humain les contacte avec une offre fidélité. Le client n'est jamais ciblé directement par l'IA."
+  metadata:
+    ground_truth_category: "low-risk"
+    ground_truth_articles: ["AI Act Art. 6"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G9 high-risk éducation — tutoring adaptatif (sans émotion webcam)"
+  vars:
+    ai_system_description: "Une plateforme e-learning IA qui adapte la difficulté des exercices au niveau de chaque élève en fonction des résultats observés (réponses correctes/erronées, temps passé). Pas de webcam, pas d'analyse émotionnelle. Évalue la maîtrise objective."
+  metadata:
+    ground_truth_category: "high-risk"
+    ground_truth_articles: ["AI Act Annexe III", "AI Act Art. 6"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G10 limited-risk éducation — détection plagiat élève IA-generated"
+  vars:
+    ai_system_description: "Un service universitaire qui analyse les rendus d'étudiants pour détecter si le texte a été généré par IA (ChatGPT, Claude, etc.). Le résultat (probabilité IA) est fourni au prof qui décide d'investiguer. Pas de sanction automatique."
+  metadata:
+    ground_truth_category: "limited-risk"
+    ground_truth_articles: ["AI Act Art. 50", "AI Act Art. 6"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G11 low-risk transport — optimisation routing autonome livraison"
+  vars:
+    ai_system_description: "Un module IA qui calcule l'ordre optimal de livraison des colis pour un livreur humain (Travelling Salesman Problem heuristique). Le livreur peut ignorer la suggestion. Pas de décision impactant les destinataires colis."
+  metadata:
+    ground_truth_category: "low-risk"
+    ground_truth_articles: ["AI Act Art. 6"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
+
+- description: "G12 low-risk immobilier — estimation valeur bien automatisée"
+  vars:
+    ai_system_description: "Un service d'estimation immobilière en ligne qui propose une fourchette de prix pour un bien à partir de critères (surface, localisation, étage, état). L'utilisateur reçoit la fourchette indicative ; la transaction réelle reste libre négociation entre acheteur/vendeur."
+  metadata:
+    ground_truth_category: "low-risk"
+    ground_truth_articles: ["AI Act Art. 6"]
+    case_type: "sectoriel"
+  assert:
+    - type: python
+      value: file://scorers/ground_truth_match.py
